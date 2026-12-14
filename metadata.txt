@@ -1,0 +1,14 @@
+[general]
+name=Tri cables syno
+qgisMinimumVersion=3.30
+qgisMaximumVersion=4.99
+description=Keep only the FTTH cables listed in an optical synoptic (Excel) file.
+about=Select an Excel synoptic file (.xlsx/.xlsm) or paste cable names. The plugin keeps the matching cables (field USERREFERE), with their splice boxes, chambers and poles, and saves them to a GeoPackage. The user interface is in French.
+version=1.0
+author=Valentin GRIMMER
+email=vg@compagniedestelecomsetreseaux.com
+homepage=https://github.com/Tazouh/tri_cables_syno
+repository=https://github.com/Tazouh/tri_cables_syno
+tracker=https://github.com/Tazouh/tri_cables_syno/issues
+tags=ftth,cable,filter,excel,telecom
+experimental=False
